@@ -16,7 +16,7 @@ permissions:
 
 jobs:
     pre-tokenizer-hashes:
-        runs-on: ubuntu-slim
+        runs-on: play-2vcpu
 
         steps:
         - name: Checkout repository

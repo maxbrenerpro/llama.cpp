@@ -198,7 +198,7 @@ jobs:
           PYTEST_WORKERS=1 ./tests.sh
 
   server-kleidiai:
-    runs-on: ah-ubuntu_24_04-c8g_8x
+    runs-on: play-2vcpu
 
     steps:
       - name: Clone

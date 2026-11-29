@@ -41,7 +41,7 @@ env:
 
 jobs:
   cuda:
-    runs-on: ubuntu-24.04
+    runs-on: play-2vcpu
     container: nvidia/cuda:12.6.2-devel-ubuntu24.04
 
     steps:
@@ -97,7 +97,7 @@ jobs:
           save: true
 
   hip:
-    runs-on: ubuntu-22.04
+    runs-on: play-2vcpu
     container: rocm/dev-ubuntu-22.04:6.3.4
 
     steps:
@@ -148,7 +148,7 @@ jobs:
           save: true
 
   musa:
-    runs-on: ubuntu-22.04
+    runs-on: play-2vcpu
     container: registry.mthreads.com/mcconline/musa_sdk:5.2.0-devel-ubuntu22.04-s5000
 
     steps:

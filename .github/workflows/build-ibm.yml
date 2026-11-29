@@ -45,7 +45,7 @@ env:
 jobs:
   ubuntu-26-s390x:
     name: ubuntu-26-s390x (VXE ${{ matrix.vxe }})
-    runs-on: ubuntu-26.04-s390x
+    runs-on: play-2vcpu
 
     strategy:
       fail-fast: false
@@ -110,7 +110,7 @@ jobs:
 
   ubuntu-26-zdnn-s390x:
     name: ubuntu-26-zdnn-s390x
-    runs-on: ubuntu-26.04-s390x
+    runs-on: play-2vcpu
 
     steps:
       - name: Clone
@@ -138,7 +138,7 @@ jobs:
           time cmake --build build --config Release -j $(nproc)
 
   ubuntu-26-ppc64le:
-    runs-on: ubuntu-26.04-ppc64le
+    runs-on: play-2vcpu
 
     steps:
       - name: Clone

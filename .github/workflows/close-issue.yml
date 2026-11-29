@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   close-issues:
-    runs-on: ubuntu-slim
+    runs-on: play-2vcpu
     permissions:
       issues: write
       pull-requests: write

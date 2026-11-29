@@ -33,7 +33,7 @@ concurrency:
 
 jobs:
   android-ndk-snapdragon:
-    runs-on: ubuntu-26.04
+    runs-on: play-2vcpu
     container:
       image: 'ghcr.io/snapdragon-toolchain/arm64-android:v0.8'
     defaults:
@@ -67,7 +67,7 @@ jobs:
           path: pkg-snapdragon/llama.cpp
 
   linux-iot-snapdragon:
-    runs-on: ubuntu-26.04
+    runs-on: play-2vcpu
     container:
       image: 'ghcr.io/snapdragon-toolchain/arm64-linux:v0.8'
     defaults:

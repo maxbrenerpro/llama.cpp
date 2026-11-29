@@ -20,7 +20,7 @@ permissions:
 
 jobs:
     update-ops-docs:
-        runs-on: ubuntu-slim
+        runs-on: play-2vcpu
 
         steps:
         - name: Checkout repository

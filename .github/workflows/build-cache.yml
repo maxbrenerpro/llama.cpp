@@ -41,7 +41,7 @@ jobs:
   #        version: ${{ env.SPACEMIT_IME_TOOLCHAIN_VERSION }}
 
   ubuntu-26-openvino-cache:
-    runs-on: ubuntu-26.04
+    runs-on: play-2vcpu
 
     env:
       # Sync versions in build-openvino.yml, ci-self-hosted-openvino.yml, release.yml, release-publish.yml, build-cache.yml, .devops/openvino.Dockerfile, docs/backend/OPENVINO.md

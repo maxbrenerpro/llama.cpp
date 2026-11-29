@@ -44,7 +44,7 @@ env:
 
 jobs:
   ubuntu-22-hip-quality-check:
-    runs-on: ubuntu-22.04
+    runs-on: play-2vcpu
     container: rocm/dev-ubuntu-22.04:7.2.1
     steps:
       - name: Dependencies

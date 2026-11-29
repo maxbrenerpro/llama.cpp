@@ -277,7 +277,7 @@ jobs:
           cmake --build build --config Release -j $(nproc)
 
   ubuntu-26-riscv64-cpu-spacemit-ime-cross:
-    runs-on: ubuntu-26.04
+    runs-on: play-2vcpu
 
     env:
       # Make sure this is in sync with build-cache.yml

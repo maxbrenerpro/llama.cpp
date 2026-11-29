@@ -39,7 +39,7 @@ env:
 
 jobs:
   ubuntu-cpu-riscv64-native:
-    runs-on: ubuntu-24.04-riscv
+    runs-on: play-2vcpu
 
     steps:
       - name: Install dependencies

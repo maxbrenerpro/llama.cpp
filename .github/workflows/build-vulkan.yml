@@ -97,7 +97,7 @@ jobs:
           save: true
 
   ubuntu-llvmpipe:
-    runs-on: ubuntu-26.04
+    runs-on: play-2vcpu
 
     steps:
       - name: Clone
